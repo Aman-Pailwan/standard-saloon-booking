@@ -158,7 +158,7 @@ img {
 .festival-ticker-track {
   display: flex;
   width: max-content;
-  animation: festivalTicker 38s linear infinite;
+  animation: festivalTicker 42s linear infinite;
   cursor: default;
 }
 
@@ -1390,75 +1390,6 @@ img {
   .form-grid-2 {
     grid-template-columns: 1fr;
     gap: 1rem;
-  }
-}
-
-/* ==========================================================================
-   Diwali Firecrackers Animation Overlay & Toggle Button
-   ========================================================================== */
-#fireworks-canvas {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 95;
-}
-
-.fireworks-toggle-btn {
-  position: fixed;
-  bottom: 1.2rem;
-  right: 1.2rem;
-  z-index: 105;
-  background: rgba(44, 36, 32, 0.88);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(245, 217, 138, 0.45);
-  color: #f5d98a;
-  padding: 0.45rem 0.95rem;
-  border-radius: var(--radius-pill);
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.4px;
-  cursor: pointer;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
-  transition: var(--transition-fast);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  user-select: none;
-}
-
-.fireworks-toggle-btn strong {
-  color: #ffffff;
-  font-weight: 700;
-}
-
-.fireworks-toggle-btn:hover {
-  background: rgba(44, 36, 32, 0.96);
-  border-color: #f5d98a;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(245, 217, 138, 0.3);
-}
-
-.fireworks-toggle-btn.is-off {
-  opacity: 0.65;
-  color: #c4b5a5;
-  border-color: rgba(196, 169, 125, 0.2);
-}
-
-.fireworks-toggle-btn.is-off:hover {
-  opacity: 1;
-}
-
-@media (max-width: 520px) {
-  .fireworks-toggle-btn {
-    bottom: 0.8rem;
-    right: 0.8rem;
-    font-size: 0.72rem;
-    padding: 0.35rem 0.75rem;
   }
 }
 
